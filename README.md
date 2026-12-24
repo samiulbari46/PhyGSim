@@ -42,9 +42,9 @@ For a quick trial, keep only patient 2301 and lower `MCMC_STEPS`, `N_TRIALS` and
 4. Validate over nine rolling-origin folds per patient
 5. Evaluate with RMSE, MAE, MAPE, Clarke Error Grid and ISO 15197:2013 limits
 
-## Authors
+## Author
 
-Samiul Bari and Md Maruf Hossain Shuvo, The University of Texas at El Paso
+Samiul Bari
 
 ## Disclaimer
 
